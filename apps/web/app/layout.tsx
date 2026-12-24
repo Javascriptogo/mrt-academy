@@ -1,8 +1,7 @@
 import Link from 'next/link';
-import SiemensPlcLab from '../../../components/SiemensPlcLab';
-import RobotJogLab from '../../../components/RobotJogLab';
-import AutomatedCellLab from '../../../components/AutomatedCellLab';
-
+import SiemensPlcLab from '../components/SiemensPlcLab';
+import RobotJogLab from '../components/RobotJogLab';
+import AutomatedCellLab from '../components/AutomatedCellLab';
 export const metadata: Metadata = {
   title: 'MrT Industrial Automation Academy | plctech.pro',
   description: 'Vendor-independent PLC, robotics, and virtual factory training.',
