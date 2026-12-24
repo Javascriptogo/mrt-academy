@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "baseUrl": ".",
+    "paths": {
+      "@mrt/io-bus": ["packages/io-bus/src/index.ts"],
+      "@mrt/plc-engine": ["packages/plc-engine/src/index.ts"],
+      "@mrt/robot-engine": ["packages/robot-engine/src/index.ts"]
+    }
+  }
+}
